@@ -1,0 +1,6 @@
+{
+  "name": "Codex Arcana — D&D 5e Reference Compendium",
+  "description": "A searchable tabletop reference book covering D&D 5e core rules, conditions, spells, monster stat blocks, and character classes with daylight parchment and dark campaign reading modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
